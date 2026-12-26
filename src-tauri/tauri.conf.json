@@ -14,8 +14,8 @@
     "windows": [
       {
         "title": "MediaConverter â€” Arcane Edition",
-        "width": 1440,
-        "height": 940,
+        "width": 1160,
+        "height": 700,
         "minWidth": 900,
         "minHeight": 700,
         "resizable": true
